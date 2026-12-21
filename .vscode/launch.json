@@ -1,0 +1,32 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "QuestQuest (DesktopGL)",
+            "type": "dotnet",
+            "request": "launch",
+            "projectPath": "${workspaceFolder}/QuestQuest.DesktopGL/QuestQuest.DesktopGL.csproj",
+            "preLaunchTask": "Build: QuestQuest.DesktopGL"
+        },
+        {
+            "name": "QuestQuest (DesktopVK)",
+            "type": "dotnet",
+            "request": "launch",
+            "projectPath": "${workspaceFolder}/QuestQuest.DesktopVK/QuestQuest.DesktopVK.csproj",
+            "preLaunchTask": "Build: QuestQuest.DesktopVK"
+        },
+        {
+            "name": "QuestQuest (WindowsDX12)",
+            "type": "dotnet",
+            "request": "launch",
+            "projectPath": "${workspaceFolder}/QuestQuest.WindowsDX12/QuestQuest.WindowsDX12.csproj",
+            "preLaunchTask": "Build: QuestQuest.WindowsDX12"
+        },
+        {
+            "name": "QuestQuest (Android / iOS)",
+            "type": "maui",
+            "request": "launch",
+            "preLaunchTask": "maui: Build"
+        }
+    ]
+}

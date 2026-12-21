@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="QuestQuest.Android/QuestQuest.Android.csproj" />
+  <Project Path="QuestQuest.Content/QuestQuest.Content.csproj" />
+  <Project Path="QuestQuest.Core/QuestQuest.Core.csproj" />
+  <Project Path="QuestQuest.DesktopGL/QuestQuest.DesktopGL.csproj" />
+  <Project Path="QuestQuest.DesktopVK/QuestQuest.DesktopVK.csproj" />
+  <Project Path="QuestQuest.iOS/QuestQuest.iOS.csproj" />
+  <Project Path="QuestQuest.WindowsDX12/QuestQuest.WindowsDX12.csproj" />
+</Solution>
